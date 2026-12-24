@@ -217,6 +217,12 @@ Pour **Edilkamin Control**, l'ESP32 qui dialogue avec le poêle s'installe en un
 - Toute nouvelle entité est documentée dans le README et visible dans le panneau de l'intégration.
 - Les captures d'écran sont regroupées dans `docs/screenshots` et n'utilisent que des entités fictives.
 
+## ⚠️ Avertissement
+
+Ces projets sont gratuits et fournis « tels quels », sans aucune garantie : vous les utilisez à vos risques et périls. L'auteur dégage toute responsabilité en cas de bug, de panne, de perte de données ou de tout autre dommage lié à leur utilisation.
+
+Certains pilotent de vrais équipements (poêle, volets, alarme, chauffage). Ils ne remplacent ni leurs sécurités, ni leur entretien. Faites une sauvegarde de Home Assistant avant l'installation, testez en étant présent et lisez l'avertissement du projet sur GitHub.
+
 ## 📄 Licence
 
 Sauf mention contraire dans le dépôt concerné, mes projets sont publiés sous licence open source. Consultez le fichier `LICENSE` de chaque dépôt.
@@ -254,8 +260,14 @@ Please open an issue in the relevant repository with your Home Assistant version
 
 > 🔒 Remove any personal information (entity names, addresses, tokens) before sharing logs or screenshots.
 
+### Disclaimer
+
+These projects are free and provided "as is", without any warranty: you use them at your own risk. The author accepts no liability for any bug, failure, data loss or other damage related to their use.
+
+Some of them control real equipment (stove, shutters, alarm, heating). They do not replace its safety devices or its maintenance. Back up Home Assistant before installing, test while you are at home and read the project's disclaimer on GitHub.
+
 ### License
 
 Unless stated otherwise in a repository, my projects are released under an open source license. See each repository's `LICENSE` file.
 
-<div align="center"><sub>Non affilié à Home Assistant ni aux marques citées · Not affiliated with Home Assistant or the brands mentioned.</sub></div>
+<div align="center"><sub>Projets indépendants, non affiliés à Home Assistant ni aux marques citées, et ni approuvés ni soutenus par elles.<br>Independent projects, not affiliated with, endorsed by or supported by Home Assistant or the brands mentioned.</sub></div>
